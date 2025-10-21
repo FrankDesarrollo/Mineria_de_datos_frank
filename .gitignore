@@ -1,6 +1,33 @@
-﻿venv/
-.ipynb_checkpoints/
+﻿# --- ARCHIVOS Y CARPETAS A IGNORAR EN GIT ---
+# Carpetas de entorno virtual
+venv/
+env/
+
+# Configuraciones locales
+.vscode/
+.idea/
+
+# Archivos temporales o de caché
 __pycache__/
 *.pyc
-.vscode/
+*.pyo
+*.pyd
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Archivos de sistema
 .DS_Store
+Thumbs.db
+
+# Archivos ocultos de usuario
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Dataset pesados (si no quieres subirlos)
+# mi_dataset/*.csv
+
+# Archivos de entorno
+.env
